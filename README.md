@@ -43,10 +43,6 @@ npm install
 npm run dev
 ```
 
-| Service | URL |
-|---------|-----|
-| Web app | http://localhost:5173 |
-| API | http://localhost:3001 |
 
 ### 3. Build
 
